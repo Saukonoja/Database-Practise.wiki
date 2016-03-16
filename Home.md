@@ -11,10 +11,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 | [Käsitemallit](Käsitemallit) | | 
 | [Luokkamallit](Luokkamallit) | |
 | [Sekvenssikaavio](Sekvenssikaavio) | |
-| [Communication plan](communication-plan)| | | 
-| [Risk management plan](risk-management-plan) | | 
-| [Requirements specification](requirements-specification) | |
-| [Project contract](project-contract) | | 
-| [Technical documentation](technical-documentation) | | 
-| [Manual & documentation](manual-&-documentation) | | 
-| [Checklist](checklist) | |
+| [Projektisuunnitelma](Projektisuunnitelma)| | | 
+| [E&R -kaaviot tietokannasta](E&R -kaaviot tietokannasta) | | 
+| [Kokonaiskuvaus](Kokonaiskuvaus) | |
+
