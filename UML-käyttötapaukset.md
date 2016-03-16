@@ -6,21 +6,21 @@
 ### User stories
 #### Admin
 Pääkäyttäjänä haluan 
-muokata kannan sisältöä
-lisätä teitoja kantaan
-poistaa tietoja kannasta
-poistaa rekisteröityneitä käyttäjiä
+muokata kannan sisältöä,
+lisätä teitoja kantaan,
+poistaa tietoja kannasta,
+poistaa rekisteröityneitä käyttäjiä sekä
 selata, hakea ja kuunnella sisältöä
 
 #### Rekisteröitynyt käyttäjä
 Rekisteröityneenä käyttäjän haluan
-muokata kannan sisältöä
-lisätä teitoja kantaan
-poistaa tietoja kannasta
+muokata kannan sisältöä,
+lisätä teitoja kantaan,
+poistaa tietoja kannasta sekä
 selata, hakea ja kuunnella sisältöä
 
 #### Peruskäyttäjä
 Peruskäyttäjänä haluan
-selata, hakea ja kuunnella sisältöä
+selata, hakea ja kuunnella sisältöä sekä
 mahdollisuuden rekisteröityä
 
