@@ -1,0 +1,1 @@
+(C) Timo & Janne Ltd.
