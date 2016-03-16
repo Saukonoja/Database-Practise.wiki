@@ -5,7 +5,12 @@
 
 ### User stories
 #### Admin
-Pääkäyttäjänä haluan muokata kannan sisältöä
+Pääkäyttäjänä haluan 
 
-                     lisätä tietoja kantaan
+muokata kannan sisältöä
+lisätä teitoja kantaan
+poistaa tietoja kannasta
+poistaa rekisteröityneitä käyttäjiä
+selata, hakea ja kuunnella sisältöä
+
 
