@@ -1,7 +1,11 @@
 # Johdanto
-Asiakas on tilannut Web -pohjaisen musiikkitietokantasovelluksen. 
+Asiakas on tilannut Web -pohjaisen musiikkitietokantasovelluksen.
+ 
 Sovelluksella tulee olemaan kolmenlaisia käyttäjiä: Pääkäyttäjä(admin), rekisteröitynyt käyttäjä (registered) ja rekisteröitymätön käyttäjä(user). 
-Sovelluksen käyttöliittymän tulee olla selkeä, helppokäyttöinen ja miellyttävän näköinen mahdollisesti muokattava. Sovelluksen haku tulee toimia siten, että esimerkiksi artistin nimellä hakiessa käyttäjälle kerrotaan kaikki sen artistin cd-albumit, jotka löytyvät tietokannasta.
+
+Sovelluksen käyttöliittymän tulee olla selkeä, helppokäyttöinen ja miellyttävän näköinen mahdollisesti muokattava. 
+
+Sovelluksen haku tulee toimia siten, että esimerkiksi artistin nimellä hakiessa käyttäjälle kerrotaan kaikki sen artistin cd-albumit, jotka löytyvät tietokannasta.
 
 
 ## Käyttäjät
