@@ -8,7 +8,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 
 | What | Responsibility  | Status | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Schedule](schedule) | | | | |
+| [Kuvaus](kuvaus) | | | | |
 | [Project review](project-review) | | | | |
 | [Time management](time-management) | | | | |
 | [Team introduction](team-introduction) | | | | |
