@@ -1,4 +1,11 @@
-## Käyttötapauskaavio
-http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html
+### Käyttötapauskaavio
+[Use Case Diagram](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
 
 ![Use Case](http://i.imgur.com/oyVN2f4.png?1)
+
+### User stories
+#### Admin
+Pääkäyttäjänä haluan muokata kannan sisältöä
+
+                     lisätä tietoja kantaan
+
