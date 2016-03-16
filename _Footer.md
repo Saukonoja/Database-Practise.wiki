@@ -1,1 +1,1 @@
-&copy; Timo & Janne Ltd.
+&copy; Janne & Timo Ltd.
