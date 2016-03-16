@@ -11,4 +11,6 @@ Sovelluksen haku tulee toimia siten, että esimerkiksi artistin nimellä hakiess
 ## Käyttäjät
 
 ### Pääkäyttäjä(admin)
-Pääkäyttäjä voi lisätä 
+Pääkäyttäjä voi muokata tietokannan sisältöä, lisätä tietoja ja uusia käyttäjiä kantaan tai poistaa tietoja ja käyttäjiä kannasta.
+
+ 
