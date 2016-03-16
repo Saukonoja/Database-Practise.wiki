@@ -8,9 +8,13 @@
 Pääkäyttäjänä haluan 
 
 muokata kannan sisältöä
+
 lisätä teitoja kantaan
+
 poistaa tietoja kannasta
+
 poistaa rekisteröityneitä käyttäjiä
+
 selata, hakea ja kuunnella sisältöä
 
 
