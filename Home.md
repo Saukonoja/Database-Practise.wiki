@@ -7,7 +7,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 |:----:|:----:|
 | [Kuvaus](Kuvaus) | |
 | [Suunnitellut näytöt](Suunnitellut näytöt) | | 
-| [UML:n käyttötapaukset](UML:n käyttötapaukset) | | 
+| [UML käyttötapaukset](UML käyttötapaukset) | | 
 | [Käsitemallit](Käsitemallit) | | 
 | [Luokkamallit](Luokkamallit) | |
 | [Sekvenssikaavio](Sekvenssikaavio) | |
