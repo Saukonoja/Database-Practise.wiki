@@ -1,5 +1,5 @@
 
-Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunniteltu Palvelinohjelmointi -kurssilla toteutettu websovellus.
+Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunniteltu Palvelinohjelmointi -kurssilla toteutettava websovellus.
 
 
 
