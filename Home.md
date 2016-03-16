@@ -5,12 +5,12 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 
 | What | Responsibility |
 |:----:|:----:|
-| [Kuvaus](kuvaus) | |
-| [Suunnitellut näytöt](naytot) | | 
-| [UML:n Käyttötapaukset](umlkaytto) | | 
-| [Käsitemallit](kasitemalli) | | 
-| [Luokkamallit](luokkamalli) | |
-| [Sekvenssikaavio](sekvenssikaavio) | |
+| [Kuvaus](Kuvaus) | |
+| [Suunnitellut näytöt](Suunnitellut näytöt) | | 
+| [UML:n käyttötapaukset](UML:n käyttötapaukset) | | 
+| [Käsitemallit](Käsitemallit) | | 
+| [Luokkamallit](Luokkamallit) | |
+| [Sekvenssikaavio](Sekvenssikaavio) | |
 | [Communication plan](communication-plan)| | | 
 | [Risk management plan](risk-management-plan) | | 
 | [Requirements specification](requirements-specification) | |
