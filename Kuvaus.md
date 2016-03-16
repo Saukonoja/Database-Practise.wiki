@@ -13,4 +13,10 @@ Sovelluksen haku tulee toimia siten, että esimerkiksi artistin nimellä hakiess
 ###### Pääkäyttäjä(admin)
 Pääkäyttäjä voi muokata tietokannan sisältöä, lisätä tietoja ja uusia käyttäjiä kantaan tai poistaa tietoja ja käyttäjiä kannasta.
 
+###### Rekisteröitynyt käyttäjä(registered) 
+Rekisteröitynyt käyttäjä voi muokata kannan sisältöä sekä lisätä ja poistaa tietoja kannasta.
+
+###### Rekisteröitymätön käyttäjä(user)
+Rekisteröitymätön eli peruskäyttäjä voi selailla ja hakea tietoja tietokannasta.
+
  
