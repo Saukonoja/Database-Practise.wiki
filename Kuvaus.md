@@ -1,1 +1,5 @@
-Kuvaus ongelmasta
+# Johdanto
+Asiakas on tilannut Web -pohjaisen musiikkitietokantasovelluksen. 
+
+
+##
