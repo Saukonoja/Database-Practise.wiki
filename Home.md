@@ -3,13 +3,10 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 
 
 
-
-
-
 | What | Responsibility  |
 |:----:|:----:|:-----:|
 | [Kuvaus](kuvaus) | | | 
-| [Project review](project-review) | | | 
+| [Suunnitellut näytöt](naytot) | | | 
 | [Time management](time-management) | | | 
 | [Team introduction](team-introduction) | | | 
 | [Schedule & resources](schedule-&-resources) | | | 
