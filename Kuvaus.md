@@ -19,7 +19,7 @@ Rekisteröitynyt käyttäjä voi muokata kannan sisältöä sekä lisätä ja po
 Rekisteröitymätön eli peruskäyttäjä voi selailla ja hakea tietoja tietokannasta.
 
 ### Käyttöliittymä
-Käyttäjien tulee voida selata ja hakea tietoja albumeista, artisteista ja kappaleista. Käyttäjällä tulee olla mahdollisuus saada lista tietyn levy-yhtön julkaisemista albumeista, sekä tiettynä vuonna julkaistuista albumeista.
+Käyttäjien tulee voida selata ja hakea tietoja albumeista, artisteista ja kappaleista. Käyttäjällä tulee olla mahdollisuus saada lista tietyn levy-yhtön julkaisemista albumeista, sekä tiettynä vuonna julkaistuista albumeista. Sovelluksessa tulee olla toimiva Youtube-integraatio, jonka kautta voi kuunnella kappaleen Youtubesta löytyvän videon sivua vaihtamatta.
 
 
  
