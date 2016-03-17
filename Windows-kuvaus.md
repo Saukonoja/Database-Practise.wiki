@@ -1,1 +1,4 @@
-f
+Tekijät: Timo Saukonoja, Janne Hakala
+
+Toteutamme tietokannat kurssille tehdylle tietokannalle Wpf-pohjaisen käyttöliittymän, jonka avulla musiikkitietokannan tietoja voi mm. selata, lisätä, hakea ja poistaa. 
+Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Kappaletta klikattaessa sovellukseen integroidaan Youtube -video kyseisestä kappaleesta. 
