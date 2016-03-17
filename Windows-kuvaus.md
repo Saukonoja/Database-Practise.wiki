@@ -3,8 +3,10 @@ Tekijät: Timo Saukonoja, Janne Hakala
 ##Kuvaus
 
 Toteutamme tietokannat kurssille tehdylle tietokannalle Wpf-pohjaisen käyttöliittymän, jonka avulla musiikkitietokannan tietoja voi mm. selata, lisätä, hakea ja poistaa. 
-Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia. Kappaletta klikattaessa sovellukseen integroidaan Youtube -video kyseisestä kappaleesta. 
+Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Kappaletta klikattaessa sovellukseen integroidaan Youtube -video kyseisestä kappaleesta. 
 
+##Toteutus
+Työ kirjoitetaan C#-kielellä Wpf -applikaatioksi Visual Studio 2015 editoria käyttämällä. Tietokantana toimii koulun omalla mysql palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa. Esimerkiksi omia soittolistoja.
 ##Use case diagram
 [Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
 
@@ -17,3 +19,6 @@ Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kir
 ##MockUp
 [MockUp](https://www.fluidui.com/editor/live/preview/p_byJml8ApLSyWx45nxdl4q6C0g8egqWu6.1458117542536) MockUpissa voi liikkua painamalla Login jne.
 ![Mock](http://i.imgur.com/cUykfsk.png)
+
+##Tietokanta
+Data varastoidaan MySQL -tietokantaan, josta se kirjautumisen yhteydessä ladataan sovelluksen käyttöön joko osissa tai kaikki kerrallaan. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia.
