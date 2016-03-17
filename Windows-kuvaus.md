@@ -21,4 +21,4 @@ Työ kirjoitetaan C# -kielellä Wpf -sovellukseksi Visual Studio 2015 editoria k
 ![Mock](http://i.imgur.com/cUykfsk.png)
 
 ##Tietokanta
-Data varastoidaan MySQL -tietokantaan, josta se kirjautumisen yhteydessä ladataan sovelluksen käyttöön joko osissa tai kaikki kerrallaan. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia.
+Data varastoidaan MySQL -tietokantaan, josta se käynnistksen yhteydessä ladataan sovelluksen käyttöön joko osissa tai kaikki kerrallaan. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia.
