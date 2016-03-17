@@ -15,5 +15,5 @@ Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kir
 ![3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
 
 ##MockUp
-[MockUp](https://www.fluidui.com/editor/live/preview/p_byJml8ApLSyWx45nxdl4q6C0g8egqWu6.1458117542536)
+[MockUp](https://www.fluidui.com/editor/live/preview/p_byJml8ApLSyWx45nxdl4q6C0g8egqWu6.1458117542536) MockUpissa voi liikkua painamalla Login jne.
 ![Mock](http://i.imgur.com/cUykfsk.png)
