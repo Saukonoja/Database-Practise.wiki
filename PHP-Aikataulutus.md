@@ -1,6 +1,6 @@
 | Tehtävä | Vastuu | Aikataulu |
 |:----:|:----:|:----:|
-|**UI** | | |
+|**UI**|
 | Elementit | Janne |  |
 | Kirjautuminen | Timo | |
 | Rekisteröityminen | Timo | |
