@@ -1,0 +1,3 @@
+Harjoitustyöaiheemme tälle kurssille on Ohjelmistosuunnittelu-kurssilla suunnitellun websovelluksen toteuttaminen.
+Toteutamme tietokannat kurssille tehdylle tietokannalle php-pohjaisen käyttöliittymän, jonka avulla musiikkitietokannan tietoja voi mm. selata, lisätä, hakea ja poistaa. 
+Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana, joka pystyy lisäämään uusia käyttäjiä, jotka pystyvät myös kirjautumaan käyttöliittymään. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia. Kappaletta klikattaessa selaimeen integroidaan Youtube -video kyseisestä kappaleesta. 
