@@ -10,9 +10,10 @@ Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kir
 
 ![Use Case](http://i.imgur.com/oyVN2f4.png?1)
 
-## 3-kerros arkkitehtuuri
+## Kolmikerrosarkkitehtuuri
 [3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
 ![3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
 
+##MockUp
 [MockUp](https://www.fluidui.com/editor/live/preview/p_byJml8ApLSyWx45nxdl4q6C0g8egqWu6.1458117542536)
 ![Mock](http://i.imgur.com/cUykfsk.png)
