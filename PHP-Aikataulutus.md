@@ -7,6 +7,7 @@
 | Haku | Janne | |
 | Selailu | Janne | |
 | Teemat | Timo | |
+| | | |
 |**Kyselyt**|
 | Artisti| Janne |  |
 | Albumi| Timo | |
