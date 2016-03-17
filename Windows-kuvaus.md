@@ -9,5 +9,5 @@ Käyttötapauskaavio:
 ![Use Case](http://i.imgur.com/oyVN2f4.png?1)
 
 3-kerros arkkitehtuuri: 
-[3-kerros arkkitehtuuri]http://i.imgur.com/8uOGEn8.png
+[3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
 ![3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
