@@ -4,10 +4,12 @@ Toteutamme tietokannat kurssille tehdylle tietokannalle Wpf-pohjaisen käyttöli
 Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana. Uusia käyttäjiä voidaan lisätä ja he pystyvät myös kirjautumaan käyttöliittymään. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia. Kappaletta klikattaessa sovellukseen integroidaan Youtube -video kyseisestä kappaleesta. 
 
 
-[Käyttötapauskaavio:](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
+[Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
 
 ![Use Case](http://i.imgur.com/oyVN2f4.png?1)
 
 
-[3-kerros arkkitehtuuri:](http://i.imgur.com/8uOGEn8.png)
+[3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
 ![3-kerros arkkitehtuuri](http://i.imgur.com/8uOGEn8.png)
+
+[MockUp](https://www.fluidui.com/editor/live/preview/p_byJml8ApLSyWx45nxdl4q6C0g8egqWu6.1458117542536)
