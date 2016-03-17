@@ -1,17 +1,17 @@
-| Tehtävä | Vastuu | Aikataulu |
+| Tehtävä | Vastuu | Aikataulu(valmis) |
 |:----:|:----:|:----:|
 |**UI**|
-| Elementit | Janne |  |
-| Kirjautuminen | Timo | |
-| Rekisteröityminen | Timo | |
-| Haku | Janne | |
-| Selailu | Janne | |
-| Teemat | Timo | |
+| Elementit | Janne | 22.3.2016 |
+| Kirjautuminen | Timo | 23.3.2016 |
+| Rekisteröityminen | Timo | 27.3.2016 |
+| Haku | Janne | 31.3.2016 |
+| Selailu | Janne | 2.4.2016 |
+| Teemat | Timo | 10.4 |
 | | | |
 |**Kyselyt**|
-| Artisti| Janne |  |
-| Albumi| Timo | |
-| Kappale| Janne | |
-| Vuosi| Timo | |
-| Levy-yhtiö| Janne | |
-| Genre| Timo | |
+| Artisti| Janne | 22.3.2016 |
+| Albumi| Timo | 22.3.2016 |
+| Kappale| Janne | 24.3.2016 |
+| Vuosi| Timo | 24.3.2016 |
+| Levy-yhtiö| Janne | 26.3.2016  |
+| Genre| Timo | 26.3.2016 |
