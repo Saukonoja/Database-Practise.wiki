@@ -1,5 +1,5 @@
 
-Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windows -ohjelmoinnin harjoitustyöt. Ohjelmistosuunnitelu ja palvelinohjelmointi on ingeroitu keskenään.
+Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windows -ohjelmoinnin harjoitustyöt. Ohjelmistosuunnitelu ja palvelinohjelmointi on ingeroitu keskenään. Kaikissa harjoitustöissä käytetään Tietokannat -kurssilla tehtyä CD-tietokantaa.
 
 
 
