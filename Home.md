@@ -1,5 +1,5 @@
 
-Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunniteltu Palvelinohjelmointi -kurssilla toteutettava websovellus.
+Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windows -ohjelmoinnin harjoitustyöt. Ohjelmistosuunnitelu ja palvelinohjelmointi on ingeroitu keskenään.
 
 
 
