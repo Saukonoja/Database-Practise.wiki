@@ -3,7 +3,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun harjoitustyön. Työssä on suunn
 
 
 
-| Sisältö |
+| Ohjelmistosuunnittelu |
 |:----:|
 | [Kuvaus](Kuvaus) |
 | [Suunnitellut näytöt](Suunnitellut näytöt) | 
