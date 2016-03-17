@@ -5,7 +5,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 
 | Ohjelmistosuunnittelu (IIO11100) | Palvelinohjelmointi (IIM50300) | Windows-ohjelmointi (IIO11300) |
 |:----:|:----:|:----:|
-| [Kuvaus](Kuvaus) |[Kuvaus](PHP Kuvaus) | [Kuvaus](C&#35; Kuvaus) |
+| [Kuvaus](Kuvaus) |[Kuvaus](PHP Kuvaus) | [Kuvaus](Windows kuvaus) |
 | [Suunnitellut näytöt](Suunnitellut näytöt) |[Aikataulutus & Työnjako](PHP Aikataulutus) | |
 | [UML käyttötapaukset](UML käyttötapaukset) | | |
 | [Käsitemallit](Käsitemallit) | | |
