@@ -15,7 +15,7 @@ selata, hakea ja kuunnella sisältöä.
 #### Rekisteröitynyt käyttäjä
 Rekisteröityneenä käyttäjän haluan
 muokata kannan sisältöä,
-lisätä teitoja kantaan,
+lisätä tietoja kantaan,
 poistaa tietoja kannasta sekä
 selata, hakea ja kuunnella sisältöä.
 
