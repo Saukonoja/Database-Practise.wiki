@@ -12,6 +12,6 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | [Luokkamallit](Luokkamallit) | | |
 | [Sekvenssikaavio](Sekvenssikaavio) | | |
 | [Projektisuunnitelma](Projektisuunnitelma)| | | |
-| [E&R -kaaviot tietokannasta](E&R -kaaviot tietokannasta) | | |
+| [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta) | | |
 | [Kokonaiskuvaus](Kokonaiskuvaus) | | |
 
