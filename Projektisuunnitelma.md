@@ -7,7 +7,7 @@
 | Haku | Janne | 31.3.2016 | 2h |
 | Selailu | Janne | 2.4.2016 | 2h |
 | Teemat | Timo | 4.4.2016 | 2h |
-| Albumin kuvan lataaminen palvelimelle | 4.4.2016 | 2h |
+| Albumin kuvan lataaminen palvelimelle | Janne | 4.4.2016 | 2h |
 | Youtube -integraatio | Timo | 12.4.2016 | 2h |
 | | | | |
 |**Kyselyt**|
