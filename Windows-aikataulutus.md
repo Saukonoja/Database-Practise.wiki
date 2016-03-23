@@ -7,6 +7,7 @@
 | Haku | Janne | 31.3.2016 |
 | Selailu | Janne | 2.4.2016 |
 | Teemat | Timo | 7.4.2016 |
+| Youtube -integraatio | Janne | 12.4.2016 |
 | | | |
 |**Kyselyt**|
 | Artisti| Janne | 22.3.2016 |
