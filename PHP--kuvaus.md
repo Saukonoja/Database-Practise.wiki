@@ -6,7 +6,7 @@ Toteutamme tietokannat kurssille tehdylle tietokannalle php-pohjaisen käyttöli
 Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kirjautua järjestelmänvalvojana, joka pystyy lisäämään uusia käyttäjiä, jotka pystyvät myös kirjautumaan käyttöliittymään. Käyttäjien salasanat salataan käyttäen BCrypt -salausmekanismia. Kappaletta klikattaessa selaimeen integroidaan Youtube -video kyseisestä kappaleesta. 
 
 ##Toteutus
-Työ kirjoitetaan C# -kielellä Wpf -sovellukseksi Visual Studio 2015 editoria käyttämällä. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa. Esimerkiksi omia soittolistoja.
+Työ kirjoitetaan PHP -kielellä käyttäen HTML sekä CSS tekniikoita. Editorina toimii normaalitekstieditori, tässä tapauksessa Sublime Text 2. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa. Esimerkiksi omia soittolistoja.
 ##Use case diagram
 [Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
 
