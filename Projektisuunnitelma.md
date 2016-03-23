@@ -1,4 +1,4 @@
-| Tehtävä | Vastuu | Aikataulu(valmis viimmeistään) | Tunnit |
+| Tehtävä | Vastuu | Aikataulu(valmis viimeistään) | Tunnit |
 |:----:|:----:|:----:|:----:|
 |**UI**|
 | Elementit | Janne | 22.3.2016 | 3h |
