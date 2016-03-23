@@ -1,5 +1,5 @@
 ##Kaavio
 
-E&R -kaavio tietokannasta
+E&R -kaavio MySQL -tietokannasta
 
 ![Tietokanta](http://i.imgur.com/uXXOZhU.png)
