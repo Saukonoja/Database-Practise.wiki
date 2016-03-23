@@ -7,7 +7,7 @@
 #### Admin
 Pääkäyttäjänä haluan 
 muokata kannan sisältöä,
-lisätä teitoja kantaan,
+lisätä tietoja kantaan,
 poistaa tietoja kannasta,
 poistaa rekisteröityneitä käyttäjiä sekä
 selata, hakea ja kuunnella sisältöä.
