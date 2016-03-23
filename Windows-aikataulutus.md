@@ -1,4 +1,4 @@
-| Tehtävä | Vastuu | Aikataulu(valmis) |
+| Tehtävä | Vastuu | Aikataulu(valmis viimeistään) |
 |:----:|:----:|:----:|
 |**UI**|
 | Elementit | Janne | 26.3.2016 |
