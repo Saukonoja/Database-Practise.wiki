@@ -5,25 +5,43 @@
 
 ### User stories
 #### Admin
-Pääkäyttäjänä haluan muokata kannan sisältöä
+Pääkäyttäjänä voin muokata kannan sisältöä
 
-Pääkäyttäjänä haluan lisätä tietoja kantaan
+Pääkäyttäjänä voin lisätä tietoja kantaan
 
-Pääkäyttäjänä haluan poistaa tietoja kannasta
+Pääkäyttäjänä voin poistaa tietoja kannasta
 
-Pääkäyttäjänä haluan poistaa rekisteröityneitä käyttäjiä  sekä muuttaa käyttäjän oikeuksia
+Pääkäyttäjänä voin poistaa rekisteröityneitä käyttäjiä sekä muuttaa käyttäjien oikeuksia
 
-Pääkäyttäjänä voin selata, hakea ja kuunnella sisältöä
+Pääkäyttäjänä voin selata sisältöä
+
+Pääkäyttäjänä voin hakea sisältöä
+
+Pääkäyttäjänä voin kuunnella sisältöä
 
 #### Rekisteröitynyt käyttäjä
-Rekisteröityneenä käyttäjän haluan
-muokata kannan sisältöä,
-lisätä tietoja kantaan,
-poistaa tietoja kannasta sekä
-selata, hakea ja kuunnella sisältöä.
+Rekisteröityneenä käyttäjänä voin muokata kannan sisältöä
+
+Rekisteröityneenä käyttäjänä voin lisätä tietoja kantaan
+
+Rekisteröityneenä käyttäjänä voin poistaa tietoja kannasta
+
+Rekisteröityneenä käyttäjänä voin selata sisältöä
+
+Rekisteröityneenä käyttäjänä voin hakea sisältöä
+
+Rekisteröityneenä käyttäjänä voin kuunnella sisältöä
+
+Rekisteröityneenä käyttäjänä voin kirjautua järjestelmään
+
+Rekisteröityneenä käyttäjänä voin vaihtaa salasanani
 
 #### Peruskäyttäjä
-Peruskäyttäjänä haluan
-selata, hakea ja kuunnella sisältöä sekä
-mahdollisuuden rekisteröityä.
+Peruskäyttäjänä voin selata sisältöä
+
+Peruskäyttäjänä voin hakea sisältöä
+
+Peruskäyttäjänä voin kuunnella sisältöä
+
+Peruskäyttäjänä minulla on mahdollisuus rekisteröityä
 
