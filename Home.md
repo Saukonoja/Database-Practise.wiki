@@ -8,7 +8,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | [Kuvaus](Ohjelmistosuunnittelu kuvaus) |[Kuvaus](PHP kuvaus) | [Kuvaus](Windows kuvaus) |
 | [Suunnitellut näytöt](Suunnitellut näytöt) |[Aikataulutus & Työnjako](PHP Aikataulutus) |[Aikataulutus & Työnjako](Windows aikataulutus) |
 | [UML käyttötapaukset](UML käyttötapaukset) | |[Asennus](WPFasennus) |
-| [Käsitemallit](Käsitemallit) | | |
+| [Käsitemallit](Käsitemallit) | |[Tietoja ohjelmasta(WPFtietoja)] |
 | [Luokkamallit](Luokkamallit) | | |
 | [Sekvenssikaavio](Sekvenssikaavio) | | |
 | [Projektisuunnitelma](Projektisuunnitelma)| | | |
