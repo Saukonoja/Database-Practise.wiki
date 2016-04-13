@@ -4,3 +4,8 @@
 
 [Pääikkuna](http://student.labranet.jamk.fi/~H3298/MD/main.png)
 ![](http://student.labranet.jamk.fi/~H3298/MD/main.png)
+
+## Albumi -sivu
+
+[Albumi -sivu](http://student.labranet.jamk.fi/~H3298/MD/album-page.png)
+![](http://student.labranet.jamk.fi/~H3298/MD/album-page.png)
