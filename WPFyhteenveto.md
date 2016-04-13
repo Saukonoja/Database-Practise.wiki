@@ -19,6 +19,17 @@ Janne:
 * kirjautumisen 
 * rekisteröitymisen 
 * käyttäjät
+* youtube-integraatio
+
+Timo: 
+
+* suurimmaksi osaksi CRUD
+* suurimmaksi osaksi MySQL -kyselyt
+* DB-tier metodit
+* BL-tier metodit
+
+
+Joitakin osa-aluesita on tehty paljolti yhdessä face to face etenkin MySQL -kyselyiden syntaksi ja  
 
 ####Ryhmä
 50 -pistettä
