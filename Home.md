@@ -10,8 +10,8 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | [UML käyttötapaukset](UML käyttötapaukset) | |[Asennus](WPFasennus) |
 | [Käsitemallit](Käsitemallit) | |[Tietoja ohjelmasta](WPFtietoja) |
 | [Luokkamallit](Luokkamallit) | | [Kuvaruutukaappaukset](WPFkuvakaappaukset) |
-| [Sekvenssikaavio](Sekvenssikaavio) | | Vaatimukset(WPFvaatimukset) |
-| [Projektisuunnitelma](Projektisuunnitelma)| | |Ongelmat & jatkokehitys(WPFongelmat) |
+| [Sekvenssikaavio](Sekvenssikaavio) | | [Vaatimukset](WPFvaatimukset) |
+| [Projektisuunnitelma](Projektisuunnitelma)| | | [Ongelmat & jatkokehitys](WPFongelmat) |
 | [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta) | | |
 | [Kokonaiskuvaus](Kokonaiskuvaus) | | |
 
