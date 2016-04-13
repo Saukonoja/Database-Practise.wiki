@@ -1,6 +1,6 @@
 ### Luokkamalli
 
-Luokkamalli kuvaa käyttäjän autentikointiluokat sekä käyttöliittymän näkymäluokat.
+Luokkamalli kuvaa saman kuin Käsitemalli, mutta attribuuttien kanssa.
 
 [Class diagram(Bigger picture)](http://student.labranet.jamk.fi/~H3694/cdData/DatabaseClassDiagram.class.violet.html)
 
