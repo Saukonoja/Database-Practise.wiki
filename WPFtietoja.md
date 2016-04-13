@@ -1,4 +1,4 @@
-#About Music Database
+#Tietoja ohjelmasta
 
 ## Toteutetut toiminnalliset vaatimukset
 Music Database:n release versio 1.0 toteuttaa seuraavat toiminnallisuudet:
