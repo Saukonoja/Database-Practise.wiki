@@ -1,6 +1,6 @@
 ### Käsitemalli
 
-Käsitemalli kuvaa saman kuin luokkamalli, mutta ilman attribuutteja.
+Käsitemalli kuvaa käyttäjän autentikointiluokat sekä käyttöliittymän näkymäluokat.
 
 [Domain model(Bigger picture)](http://student.labranet.jamk.fi/~H3694/cdData/DatabaseDomainModel.class.violet.html)
 
