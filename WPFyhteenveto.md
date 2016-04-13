@@ -15,11 +15,12 @@ Aihevalinta oli melkoisen haastava ja yllättävänkin laaja. Arkkitehtuurina to
 ### Työn jakautuminen ryhmän kesken
 Janne:
  
-* suurin osan XAML-koodista 
+* suurin osan XAML-koodista
 * kirjautumisen 
 * rekisteröitymisen 
 * käyttäjät
 * youtube-integraatio
+
 
 Timo: 
 
@@ -29,7 +30,7 @@ Timo:
 * BL-tier metodit
 
 
-Joitakin osa-aluesita on tehty paljolti yhdessä face to face etenkin MySQL -kyselyiden syntaksi ja  
+Joitakin osa-aluesita on tehty paljolti yhdessä face to face etenkin MySQL -kyselyiden syntaksi ja mainWindow.xaml.cs sisältämä koodi on pitkälti molempien käsialaa. 
 
 ####Ryhmä
 50 -pistettä
