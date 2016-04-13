@@ -9,3 +9,5 @@ Music Database:n release versio 1.0 toteuttaa seuraavat toiminnallisuudet:
 
 -Käyttäjäksi(user) pystyy rekisteröitymään kuka vain ja pääkäyttäjä(admin) voi korottaa tavallisen käyttäjän(user) oikeudet admin-oikeuksiksi.
 
+## Toteutumatta jääneet toiminnaliset vaatimukset
+Music Database toteuttaa suunnitelman mukaiset vaatimukset.
