@@ -10,8 +10,8 @@
 
 ##Piste-ehdotukset
 
-##Ryhmä
+###Ryhmä
 
 ####Janne
 
-###Timo
+####Timo
