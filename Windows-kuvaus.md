@@ -1,4 +1,4 @@
-Tekijät: Janne Hakala, Timo Saukonoja
+**Tekijät: Janne Hakala, Timo Saukonoja**
 
 ##Kuvaus
 
