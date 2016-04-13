@@ -11,3 +11,6 @@ Music Database:n release versio 1.0 toteuttaa seuraavat toiminnallisuudet:
 
 ## Toteutumatta jääneet toiminnaliset vaatimukset
 Music Database toteuttaa suunnitelman mukaiset vaatimukset.
+
+## Ei-toiminnalliset vaatimukset
+Music Database:n käyttöliittymän tuli näyttää ammattimaiselta ja miellyttävältä käyttäjän silmään. Tähän päästiin.
