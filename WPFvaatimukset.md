@@ -8,3 +8,7 @@ Ohjelma tarvitsee toimiakseen yhteyden JAMKin LabraNet -verkkoon VPN -yhteyden a
 
 [Tietokannan luonti skriptit](http://student.labranet.jamk.fi/~H3298/MD/sqlCreate.txt)
 
+###Tietokantaan lisääminen
+
+[Tietokannan lisäys skriptit](http://student.labranet.jamk.fi/~H3298/MD/sqInsert.txt)
+
