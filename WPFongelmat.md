@@ -6,4 +6,4 @@ Wpf:n omalle WebBrowser elementille ei löytynyt toiminnallisuutta jolla kyseine
 
 ##Jatkokehitys
 
-Rekursiivinen poistaminen kaikille muokkauselementeille. Koodin siistimistä ja parantelua.
+Rekursiivinen poistaminen (esim. käyttäjän poistaessa artistia hän saa vaihtoehdot myös albumien ja niiden kappaleiden poistosta) kaikille muokkauselementeille. Koodin siistimistä ja parantelua.
