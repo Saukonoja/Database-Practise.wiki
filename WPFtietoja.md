@@ -1,0 +1,11 @@
+#About Music Database
+
+## Toteutetut toiminnalliset vaatimukset
+Music Database:n release versio 1.0 toteuttaa seuraavat toiminnallisuudet:
+
+-Tietokannan sisältöä pystyy selaamaan käyttöliittymällä, kappaleita pystyy kuuntelemaan youtube-integraation kautta ja valitusta välilehdestä pystyy hakemaan tietoa hakukentällä riippumatta käyttäjätyypistä(admin, user, quest).
+
+-Pääkäyttäjä(admin) ja peruskäyttäjä(user) pystyvät muokkaamaan tietokannan sisältöä CRUD:n mukaisesti. Tämän lisäksi pääkäyttäjä(admin) voi hallinoida peruskäyttäjien(user) tietoja.
+
+-Käyttäjäksi(user) pystyy rekisteröitymään kuka vain ja pääkäyttäjä(admin) voi korottaa tavallisen käyttäjän(user) oikeudet admin-oikeuksiksi.
+
