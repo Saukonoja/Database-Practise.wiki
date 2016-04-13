@@ -9,7 +9,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | [Suunnitellut näytöt](Suunnitellut näytöt) |[Aikataulutus & Työnjako](PHP Aikataulutus) |[Aikataulutus & Työnjako](Windows aikataulutus) |
 | [UML käyttötapaukset](UML käyttötapaukset) | |[Asennus](WPFasennus) |
 | [Käsitemallit](Käsitemallit) | |[Tietoja ohjelmasta](WPFtietoja) |
-| [Luokkamallit](Luokkamallit) | | |
+| [Luokkamallit](Luokkamallit) | | [Kuvaruutukaappaukset](WPFkuvakaappaukset) |
 | [Sekvenssikaavio](Sekvenssikaavio) | | |
 | [Projektisuunnitelma](Projektisuunnitelma)| | | |
 | [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta) | | |
