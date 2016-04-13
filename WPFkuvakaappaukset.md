@@ -18,3 +18,12 @@
 ## Kirjautumis -ikkuna
 
 ![](http://student.labranet.jamk.fi/~H3298/MD/login.png)
+
+
+#Käyttöohje
+
+Sovellus käynnistyy aluksi päänäkymään vieraskäyttäjänä, missä käyttäjä voi selata tietokannan tietoja ja kuunnella kappaleita. Oikealla ylhäällä olevasta Sign up -painikkeesta käyttäjä voi rekisteröityä sovelluksen käyttäjäksi. Rekisteröitynyt käyttäjä voi muokata, selata ja kuunnella tietokannan sisältöä. 
+
+
+
+
