@@ -9,3 +9,8 @@
 
 [Albumi -sivu](http://student.labranet.jamk.fi/~H3298/MD/album-page.png)
 ![](http://student.labranet.jamk.fi/~H3298/MD/album-page.png)
+
+## Kappale -muokkaus
+
+[Kappale -muokkaus](http://student.labranet.jamk.fi/~H3298/MD/track-crud.png)
+![](http://student.labranet.jamk.fi/~H3298/MD/track-crud.png)
