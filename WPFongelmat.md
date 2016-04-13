@@ -5,3 +5,5 @@ Wpf:n omalle WebBrowser elementille ei löytynyt toiminnallisuutta jolla kyseine
 
 
 ##Jatkokehitys
+
+Rekursiivinen poistaminen kaikille muokkauselementeille. Koodin siistimistä ja parantelua.
