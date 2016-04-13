@@ -17,5 +17,4 @@
 
 ## Kirjautumis -ikkuna
 
-[Kirjautumis -ikkuna](http://student.labranet.jamk.fi/~H3298/MD/login.png)
 ![](http://student.labranet.jamk.fi/~H3298/MD/login.png)
