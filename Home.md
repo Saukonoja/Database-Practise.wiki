@@ -11,7 +11,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | [Käsitemallit](Käsitemallit) | |[Tietoja ohjelmasta](WPFtietoja) |
 | [Luokkamallit](Luokkamallit) | | [Kuvaruutukaappaukset](WPFkuvakaappaukset) |
 | [Sekvenssikaavio](Sekvenssikaavio) | | [Vaatimukset](WPFvaatimukset) |
-| [Projektisuunnitelma](Projektisuunnitelma)| | | [Ongelmat] |
+| [Projektisuunnitelma](Projektisuunnitelma)| | | [Ongelmat](WPFongelmat) |
 | [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta) | | |
 | [Kokonaiskuvaus](Kokonaiskuvaus) | | |
 
