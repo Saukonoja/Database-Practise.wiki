@@ -27,6 +27,6 @@ Sovellus käynnistyy aluksi päänäkymään vieraskäyttäjänä, missä käytt
 ## Kappale -muokkaus
 
 [Kappale -muokkaus](http://student.labranet.jamk.fi/~H3298/MD/track-crud.png)
-![](http://student.labranet.jamk.fi/~H3298/MD/track-crud.png)
+![](http://student.labranet.jamk.fi/~H3298/MD/crud.png)
 
 
