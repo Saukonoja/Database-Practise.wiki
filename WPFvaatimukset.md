@@ -12,7 +12,7 @@ Ohjelma tarvitsee toimiakseen yhteyden JAMKin LabraNet -verkkoon VPN -yhteyden a
 
 [Tietokannan lisäys skriptit](http://student.labranet.jamk.fi/~H3298/MD/sqInsert.sql)
 
-##Tietokanta 
+###Kaavio
 
 ![Tietokanta](http://i.imgur.com/uXXOZhU.png)
 
