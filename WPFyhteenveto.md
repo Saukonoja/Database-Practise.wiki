@@ -19,7 +19,7 @@ Janne:
 * kirjautumisen 
 * rekisteröitymisen 
 * käyttäjät
-* youtube-integraatio
+* Youtube-integraatio
 
 
 Timo: 
