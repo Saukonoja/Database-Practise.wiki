@@ -6,12 +6,12 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | Ohjelmistosuunnittelu (IIO11100) | Palvelinohjelmointi (IIM50300) | Windows-ohjelmointi (IIO11300) |
 |:----:|:----:|:----:|
 | [Kuvaus](Kuvaus (IIO11100)) |[Kuvaus](PHP kuvaus) | [Kuvaus](Windows kuvaus) |
-| [Suunnitellut näytöt](Suunnitellut näytöt) |[Aikataulutus & Työnjako](PHP Aikataulutus) |[Aikataulutus & Työnjako](Windows aikataulutus) |
-| [UML käyttötapaukset](UML käyttötapaukset) | |[Asennus](WPFasennus) |
-| [Käsitemallit](Käsitemallit) | |[Tietoja ohjelmasta](WPFtietoja) |
-| [Luokkamallit](Luokkamallit) | | [Kuvaruutukaappaukset](WPFkuvakaappaukset) |
-| [Sekvenssikaavio](Sekvenssikaavio) | | [Vaatimukset](WPFvaatimukset) |
-| [Projektisuunnitelma](Projektisuunnitelma)| | [Ongelmat](WPFongelmat) |
-| [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta) | | [Yhteenveto](WPFyhteenveto) |
-| [Kokonaiskuvaus](Kokonaiskuvaus) | | |
+| [Suunnitellut näytöt](Suunnitellut näytöt (IIO11100)) |[Aikataulutus & Työnjako](PHP Aikataulutus) |[Aikataulutus & Työnjako](Windows aikataulutus) |
+| [UML käyttötapaukset](UML käyttötapaukset (IIO11100)) | |[Asennus](WPFasennus) |
+| [Käsitemallit](Käsitemallit (IIO11100)) | |[Tietoja ohjelmasta](WPFtietoja) |
+| [Luokkamallit](Luokkamallit (IIO11100)) | | [Kuvaruutukaappaukset](WPFkuvakaappaukset) |
+| [Sekvenssikaavio](Sekvenssikaavio (IIO11100)) | | [Vaatimukset](WPFvaatimukset) |
+| [Projektisuunnitelma](Projektisuunnitelma (IIO11100))| | [Ongelmat](WPFongelmat) |
+| [E&R -kaavio tietokannasta](E&R -kaavio tietokannasta (IIO11100)) | | [Yhteenveto](WPFyhteenveto) |
+| [Kokonaiskuvaus](Kokonaiskuvaus (IIO11100)) | | |
 
