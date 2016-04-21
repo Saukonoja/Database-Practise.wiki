@@ -6,7 +6,7 @@ Tämä wiki sisältää ohjelmistosuunnittelun, palvelinohjelmoinnin sekä windo
 | Ohjelmistosuunnittelu (IIO11100) | Palvelinohjelmointi (IIM50300) | Windows-ohjelmointi (IIO11300) |
 |:----:|:----:|:----:|
 | [Kuvaus](Kuvaus (IIO11100)) |[Kuvaus](Kuvaus (IIM50300)) | [Kuvaus](Kuvaus (IIO11300)) |
-| [Suunnitellut näytöt](Suunnitellut näytöt (IIO11100)) |[Aikataulutus & Työnjako](Aikataulutus (IIM50300)) |[Aikataulutus & Työnjako](Aikataulutus (IIO11300)) | [Loppudokumentaatio](http://student.labranet.jamk.fi/~H3298/iim50300/loppudokumentaatio.html)| |
+| [Suunnitellut näytöt](Suunnitellut näytöt (IIO11100)) |[Aikataulutus & Työnjako](Aikataulutus (IIM50300)) |[Aikataulutus & Työnjako](Aikataulutus (IIO11300)) | [Loppudokumentaatio]|
 | [UML käyttötapaukset](UML käyttötapaukset (IIO11100)) | |[Asennus](Asennus (IIO11300)) |
 | [Käsitemallit](Käsitemallit (IIO11100)) | |[Tietoja ohjelmasta](Tietoja ohjelmasta (IIO11300)) |
 | [Luokkamallit](Luokkamallit (IIO11100)) | | [Kuvaruutukaappaukset](Kuvakaappaukset (IIO11300)) |
