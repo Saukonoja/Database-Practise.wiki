@@ -8,7 +8,7 @@ Työ on suunnattu kaikille musiikista kiinnostuineille. Sovellukseen voidaan kir
 ##Toteutus
 Työ kirjoitetaan C# -kielellä Wpf -sovellukseksi Visual Studio 2015 editoria käyttämällä. Tietokantana toimii koulun omalla MySQL -palvelimella toimiva CD-tietokanta. Mahdollisesti tietoa voidaan tallentaa sovelluksesta XML-formaatissa. Esimerkiksi omia soittolistoja.
 ##Use case diagram
-[Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/cdDatabase.ucase.violet.html)
+[Käyttötapauskaavio](http://student.labranet.jamk.fi/~H3694/cdData/Database.ucase.violet.html)
 
 ![Use Case](http://i.imgur.com/oyVN2f4.png?1)
 
